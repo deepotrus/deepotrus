@@ -3,7 +3,7 @@
 **FPGA Engineer** in Aerospace & Defense · **MSc Physics of Complex Systems** (Turin, 110 cum laude)
 I design FPGA firmware on AMD/Xilinx devices, build DSP and data tools in Python and C, and self-host everything I can.
 
-🌐 [techdystopia.xyz](https://techdystopia.xyz) · 📫 potra.andrei@tutanota.com · 💼 [LinkedIn](https://www.linkedin.com/in/andreipotra/)
+🌐 [omnistat.space](https://omnistat.space/) · 📫 potra.andrei@tutanota.com · 💼 [LinkedIn](https://www.linkedin.com/in/andreipotra/)
 
 ## What I work on
 - **FPGA & HDL** — VHDL firmware on Artix, Kintex, Virtex, Spartan and Zynq with AMD Vivado: DMA, ADC/DAC interfaces, AXI, timing closure, multiboot redundancy
